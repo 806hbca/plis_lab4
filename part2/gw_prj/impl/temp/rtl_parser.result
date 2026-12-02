@@ -1,0 +1,44 @@
+[
+ {
+  "InstFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+  "InstLine" : 3,
+  "InstName" : "top_lfsr",
+  "ModuleFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+  "ModuleLine" : 3,
+  "ModuleName" : "top_lfsr",
+  "SubInsts" : [
+   {
+    "InstFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+    "InstLine" : 32,
+    "InstName" : "next_button",
+    "ModuleFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/button.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "button"
+   },
+   {
+    "InstFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+    "InstLine" : 35,
+    "InstName" : "reset_button",
+    "ModuleFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/button.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "button"
+   },
+   {
+    "InstFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+    "InstLine" : 38,
+    "InstName" : "pause_button",
+    "ModuleFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/button.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "button"
+   },
+   {
+    "InstFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/part2/gw_prj/src/top_lfsr.v",
+    "InstLine" : 61,
+    "InstName" : "display",
+    "ModuleFile" : "C:/Users/Rick/Desktop/ITMO/3_kurs/PLEASE/lab4/gw_prj/src/top.v",
+    "ModuleLine" : 3,
+    "ModuleName" : "top"
+   }
+  ]
+ }
+]

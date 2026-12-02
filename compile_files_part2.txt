@@ -1,0 +1,5 @@
+part2/gw_prj/src/top_lfsr.v
+part2/gw_prj/src/button.v
+gw_prj/src/top.v
+sim/display_model.v
+

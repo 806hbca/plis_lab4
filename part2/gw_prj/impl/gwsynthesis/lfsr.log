@@ -1,0 +1,28 @@
+GowinSynthesis start
+Running parser ...
+Analyzing Verilog file 'C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\src\top_lfsr.v'
+Analyzing Verilog file 'C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\src\button.v'
+Analyzing Verilog file 'C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\gw_prj\src\top.v'
+Compiling module 'top_lfsr'("C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\src\top_lfsr.v":3)
+Compiling module 'button'("C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\src\button.v":3)
+Compiling module 'top(HIDE_LEADING_ZERO=1'b1,BLANK_BETWEEN_DIGITS=1'b1)'("C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\gw_prj\src\top.v":3)
+NOTE  (EX0101) : Current top module is "top_lfsr"
+[5%] Running netlist conversion ...
+Running device independent optimization ...
+[10%] Optimizing Phase 0 completed
+[15%] Optimizing Phase 1 completed
+[25%] Optimizing Phase 2 completed
+Running inference ...
+[30%] Inferring Phase 0 completed
+[40%] Inferring Phase 1 completed
+[50%] Inferring Phase 2 completed
+[55%] Inferring Phase 3 completed
+Running technical mapping ...
+[60%] Tech-Mapping Phase 0 completed
+[65%] Tech-Mapping Phase 1 completed
+[75%] Tech-Mapping Phase 2 completed
+[80%] Tech-Mapping Phase 3 completed
+[90%] Tech-Mapping Phase 4 completed
+[95%] Generate netlist file "C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\impl\gwsynthesis\lfsr.vg" completed
+[100%] Generate report file "C:\Users\Rick\Desktop\ITMO\3_kurs\PLEASE\lab4\part2\gw_prj\impl\gwsynthesis\lfsr_syn.rpt.html" completed
+GowinSynthesis finish

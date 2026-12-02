@@ -1,0 +1,3 @@
+gw_prj/src/top.v
+sim/display_model.v
+

@@ -1,0 +1,6 @@
+
+IO_LOC "clk" H11;
+IO_LOC "ready" R1;
+IO_LOC "serial_data" P6;
+IO_LOC "shift_clk" T7;
+IO_LOC "latch" R8;
